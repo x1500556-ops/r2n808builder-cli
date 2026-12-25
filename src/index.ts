@@ -1,1 +1,1 @@
-placeholder-index
+REAL_CONTENT_PLACEHOLDER
