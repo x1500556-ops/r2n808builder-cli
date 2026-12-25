@@ -1,1 +1,1 @@
-placeholder-registry
+REAL_FULL_CONTENT
