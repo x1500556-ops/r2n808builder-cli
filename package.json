@@ -1,0 +1,20 @@
+{
+  "name": "r2n808builder-cli",
+  "version": "1.0.0",
+  "description": "A CLI that scaffolds projects from cookiecutter-style templates, including AngularJS.",
+  "type": "module",
+  "bin": {
+    "r2n808builder-cli": "dist/index.js"
+  },
+  "scripts": {
+    "start": "bun src/index.ts",
+    "dev": "bun src/index.ts",
+    "build": "bun build src/index.ts --target=bun --outdir=dist && cp -r templates dist/templates",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.0",
+    "typescript": "^5.9.0"
+  }
+}
